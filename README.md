@@ -8,17 +8,18 @@
 
 - **按主题整理资料**　把文字、图片、文档和音视频放在同一页，用链接串起相关资料包。
 - **每个附件单独选择视图**　只想列清单时用文本，需要辨认类型和大小时用卡片，需要核对内容时切到预览。重新打开仍保留各自的选择。
-- **在正文里查原件**　翻阅 PDF，查看 Word 文档、Excel 表格和 PowerPoint 幻灯片，也能浏览文本文件与压缩包目录。
+- **在正文里查原件**　单击附件打开居中预览，翻阅 PDF，查看 Word、Excel、PowerPoint、文本和压缩包目录，也可直接下载原件。
 - **控制图片占用的篇幅**　长图可以收成一行文件名或一张卡片，需要看细节时再展开。
-- **保留原始文件**　预览是只读的。要进一步处理时，可以打开原件或另存一份。
+- **编辑原件**　悬停后点击铅笔，编辑导图和 Markdown，或用系统关联应用打开 Office 文件。
+- **在资料里绘制思维导图**　直接插入、预览和编辑可继续修改的 `.drawio` 文件，可导出 PNG 或 PDF。
 
 ## 下载与使用
 
-在 [Releases](https://github.com/Leo-chi/resource-pack/releases) 下载 Apple 芯片 Mac 版 DMG，打开后将「资料包.app」移入「应用程序」。从「知识节点」升级时，先退出旧版并备份工作区。本构建使用临时签名，未经 Apple 公证。
+在 [Releases](https://github.com/Leo-chi/resource-pack/releases) 按平台选用安装包。Apple 芯片 Mac 打开 DMG，将「资料包.app」移入「应用程序」。Windows 10 或 11 的 x64 电脑运行 EXE。Windows OCR 需要 [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe)。升级前先退出旧版并备份工作区。Mac 版使用临时签名，未经 Apple 公证。Windows 安装包未做代码签名。
 
 ## 项目来源
 
-本项目基于 [思源笔记 SiYuan v3.9.0](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0) 深度改造，独立维护精简界面、附件视图和本地预览。感谢上游贡献者。沿用 AGPL-3.0 许可。
+本项目基于 [思源笔记 SiYuan v3.9.0](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0) 深度改造，独立维护精简界面、附件视图和本地预览。内置导图基于 [draw.io](https://github.com/jgraph/drawio)。感谢上游贡献者。资料包沿用 AGPL-3.0 许可。
 
 ---
 
@@ -32,14 +33,15 @@ Resource Pack was previously called Knowledge Node. We redesigned a note-taking 
 
 - **Organize materials by topic** — Combine text, images, documents, audio and video on a single page. Connect related resource packs with links.
 - **Choose a view for each attachment** — Use text for a simple list, cards to see file types and sizes, or previews to check the contents. Each attachment remembers its view when you reopen the page.
-- **Review original files on the page** — Page through PDFs, view Word documents, Excel spreadsheets and PowerPoint slides, and browse text files and the contents of archives.
+- **Review original files on the page** — Click an attachment to open a centered preview. Page through PDFs, view Word, Excel, PowerPoint and text files, browse archives, or download the original.
 - **Control how much space images take up** — Collapse a tall image to a single line showing its filename or to a card. Expand it again to see the details.
-- **Keep the original files** — Previews are read-only. To work on a file, open the original or save a separate copy.
+- **Edit original files** — Hover and click the pencil to edit mind maps and Markdown, or open Office files in the system’s associated app.
+- **Create mind maps in your notes** — Insert, preview and edit `.drawio` files, or export them to PNG or PDF.
 
 ## Download and use
 
-Download the DMG for Macs with Apple silicon from [Releases](https://github.com/Leo-chi/resource-pack/releases), open it and move `资料包.app` to Applications. If you’re upgrading from Knowledge Node, quit the previous version and back up your workspace first. This build uses an ad hoc signature and has not been notarized by Apple.
+Choose the installer for your platform from [Releases](https://github.com/Leo-chi/resource-pack/releases). On Macs with Apple silicon, open the DMG and move `资料包.app` to Applications. On x64 computers with Windows 10 or 11, run the EXE. OCR on Windows requires the [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe). Before upgrading, quit the previous version and back up your workspace. The Mac app is ad hoc signed and has not been notarized by Apple. The Windows installer is unsigned.
 
 ## Project origins
 
-Resource Pack is an extensive redesign of [SiYuan v3.9.0](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0). We independently maintain the streamlined interface, attachment views and local previews. Thanks to the upstream contributors. The project retains the AGPL-3.0 license.
+Resource Pack is an extensive redesign of [SiYuan v3.9.0](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0). We independently maintain the streamlined interface, attachment views and local previews. The built-in mind map editor is based on [draw.io](https://github.com/jgraph/drawio). Thanks to the upstream contributors. Resource Pack retains the AGPL-3.0 license.
